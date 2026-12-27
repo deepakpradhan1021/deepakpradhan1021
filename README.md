@@ -3,7 +3,7 @@
 **2nd-Year B.Tech Student in Artificial Intelligence & Machine Learning**  
 *NIMS University Rajasthan, Jaipur (2025–2029)*
 
-[LinkedIn](https://www.linkedin.com/in/deepak-pradhan-728b6737a) • [GitHub](https://github.com/deepakpradhan1021)
+[Portfolio](https://deepak-pradhan-portfolio.netlify.app) • [LinkedIn](https://www.linkedin.com/in/deepak-pradhan-728b6737a) • [GitHub](https://github.com/deepakpradhan1021)
 
 ---
 
@@ -77,5 +77,6 @@ A lightweight document Q&A assistant built to run on free cloud hosting with und
 
 If you'd like to talk about projects, give feedback, or discuss internship opportunities:
 
+- **Portfolio:** [deepak-pradhan-portfolio.netlify.app](https://deepak-pradhan-portfolio.netlify.app)
 - **LinkedIn:** [Deepak Pradhan](https://www.linkedin.com/in/deepak-pradhan-728b6737a)
 - **GitHub:** [@deepakpradhan1021](https://github.com/deepakpradhan1021)
