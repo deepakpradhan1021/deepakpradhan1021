@@ -17,14 +17,26 @@ Right now, I'm focused on strengthening my foundations in Python, classical mach
 
 ## What I Work With
 
-- **Languages:** Python (Intermediate), C (Learned), SQL (Learned), HTML, CSS, JavaScript
-- **Machine Learning & Data:** Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Sentence Transformers
-- **Web & Tools:** Streamlit, FastAPI, Git, GitHub, VS Code, Jupyter Notebook
-- **APIs:** Google Gemini API, Groq API
+- **Languages:** Python (Intermediate), TypeScript, JavaScript, SQL, C, HTML, CSS
+- **Machine Learning & Data:** Scikit-learn, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Sentence Transformers
+- **Web & Tools:** Next.js, React, FastAPI, Tailwind CSS, Streamlit, Git, GitHub, VS Code, Jupyter Notebook
+- **APIs & Services:** Google Gemini API, Groq API, OpenRouter, Hugging Face Datasets
 
 ---
 
 ## Selected Projects
+
+### [OpenDataLens](https://github.com/deepakpradhan1021/OpenDataLens)
+A guest-first, full-stack data analytics and automated machine learning platform for exploring, cleaning, visualizing, and modeling datasets with zero data leakage.
+- **Built with:** Next.js 16, React, TypeScript, Tailwind CSS, FastAPI, Scikit-learn, Pandas, SciPy, IndexedDB
+- **Features:** Multi-format ingestion (CSV, TSV, Excel, JSON, PDF, SQL) and Hugging Face Hub discovery, automated quality audits with exportable Python cleaning pipelines, 9 interactive chart types, cross-validated ML training with explainability and What-If inference, PSI/KS data drift analysis, optional BYOK AI Copilot, browser-local IndexedDB persistence, and PDF/Excel/CSV report exports.
+- **Links:** [Repository](https://github.com/deepakpradhan1021/OpenDataLens) • [Live App](https://opendatalens-app.vercel.app/) • [API Docs](https://opendatalens.onrender.com/docs)
+
+### [docRag](https://github.com/deepakpradhan1021/docRag)
+A lightweight multi-PDF Q&A assistant built to run on free cloud hosting with under 85 MB of RAM.
+- **Built with:** Python, FastAPI, PyMuPDF, LangChain, Google Gemini API, Scikit-learn, HTML, CSS, JavaScript
+- **Features:** In-memory BM25 hybrid retrieval with character n-grams and synonym/acronym expansion, intent-aware summarization, verified 1-indexed page citations with quoted excerpts, Markdown table extraction, Gemini model fallback cascade, prompt-injection defense, and sliding-window rate limiting.
+- **Links:** [Repository](https://github.com/deepakpradhan1021/docRag) • [Live Demo](https://docrag-3gb4.onrender.com) • [Netlify Mirror](https://docrag-ai.netlify.app/)
 
 ### [AI Resume Screener](https://github.com/deepakpradhan1021/resume-screener)
 An app that compares a PDF resume against a job description, calculates text similarity, spots missing skills, and gives practical suggestions using an LLM.
@@ -49,12 +61,6 @@ A classification pipeline that predicts passenger survival using demographic dat
 - **Built with:** Python, Scikit-learn, Streamlit, Pandas, Seaborn
 - **Features:** `ColumnTransformer` preprocessing pipeline, Random Forest classifier (~82% test accuracy), interactive passenger simulator.
 - **Links:** [Repository](https://github.com/deepakpradhan1021/titanic-survival-prediction) • [Live Demo](https://titanic-survival-prediction-c3s4sq29gwey7kgtujcntq.streamlit.app/)
-
-### [docRag](https://github.com/deepakpradhan1021/docRag)
-A lightweight document Q&A assistant built to run on free cloud hosting with under 85 MB of RAM.
-- **Built with:** Python, FastAPI, Streamlit, PyMuPDF, LangChain, Google Gemini API, Scikit-learn
-- **Features:** In-memory BM25 keyword search, verified page citations with quoted snippets, sliding-window rate limiting.
-- **Links:** [Repository](https://github.com/deepakpradhan1021/docRag) • [Live Demo](https://docrag-3gb4.onrender.com)
 
 ---
 
